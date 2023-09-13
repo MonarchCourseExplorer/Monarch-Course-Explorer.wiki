@@ -1,4 +1,3 @@
-> **Authors:** [Place Authors here]
 # **Glossary & Definitions**
-
+> **Authors:** [Place Authors here]
 ***
