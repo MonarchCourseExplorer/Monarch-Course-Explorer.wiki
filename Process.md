@@ -1,1 +1,1 @@
-> **Authors:** [Authors go here]
+> **Authors:** [Place Authors here]
